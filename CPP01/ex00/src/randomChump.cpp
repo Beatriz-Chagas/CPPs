@@ -6,13 +6,14 @@
 /*   By: bchagas- <bchagas-@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/09/13 03:16:09 by bchagas-          #+#    #+#             */
-/*   Updated: 2026/09/13 03:56:58 by bchagas-         ###   ########.fr       */
+/*   Updated: 2026/09/30 03:06:04 by bchagas-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "Zombie.hpp"
+#include "../include/Zombie.hpp"
 
 void randomChump( std::string name )
 {
-    
+    Zombie z_name(name);
+    z_name.announce();
 }

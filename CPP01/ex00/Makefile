@@ -6,7 +6,7 @@
 #    By: bchagas- <bchagas-@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/08/18 02:51:04 by chagas            #+#    #+#              #
-#    Updated: 2026/09/13 04:02:12 by bchagas-         ###   ########.fr        #
+#    Updated: 2026/09/30 03:14:14 by bchagas-         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -27,10 +27,10 @@ RESET  = \033[0m
 # Diretórios
 OBJS_DIR = objs
 SRCS_DIR = src
-BIN_DIR = bin
+
 
 # O arquivo executável final
-TARGET = $(BIN_DIR)/$(NAME)
+TARGET = $(NAME)
 
 # Busca arquivos .cpp e mapeia para .o
 SRCS := $(shell find $(SRCS_DIR) -type f -name "*.cpp")
@@ -41,7 +41,7 @@ all: $(TARGET)
 
 # Como montar o executável final
 $(TARGET): $(OBJS)
-	@mkdir -p $(BIN_DIR)
+	
 	@$(CXX) $(CXXFLAGS) $(CPPFLAGS) $(OBJS) -o $@
 	@printf "$(GREEN)🚀 Release binary created at $@$(RESET)\n"
 
@@ -57,7 +57,7 @@ clean:
 
 # Limpeza total
 fclean: clean
-	@rm -rf $(BIN_DIR)
+	@rm -rf $(NAME)
 	@printf "$(RED)💥 Binaries removed.$(RESET)\n"
 
 # Refazer tudo
