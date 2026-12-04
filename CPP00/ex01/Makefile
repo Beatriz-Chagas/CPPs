@@ -3,16 +3,16 @@
 #                                                         :::      ::::::::    #
 #    Makefile                                           :+:      :+:    :+:    #
 #                                                     +:+ +:+         +:+      #
-#    By: bchagas- <bchagas-@student.42.fr>          +#+  +:+       +#+         #
+#    By: chagas <chagas@student.42.fr>              +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/08/18 02:51:04 by chagas            #+#    #+#              #
-#    Updated: 2026/11/19 03:52:40 by bchagas-         ###   ########.fr        #
+#    Updated: 2026/12/03 22:35:06 by chagas           ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
-NAME = zombie
 
-# Convenções de C++
+NAME = phonebook
+
 CXX = c++
 CXXFLAGS = -Wall -Wextra -Werror -std=c++98
 CPPFLAGS = -I./include
@@ -20,47 +20,42 @@ CPPFLAGS = -I./include
 # Cores
 GREEN  = \033[0;32m
 RED    = \033[0;31m
-BLUE   = \033[0;34m
-YELLOW = \033[0;33m
 RESET  = \033[0m
 
 # Diretórios
-OBJS_DIR = objs
 SRCS_DIR = src
+INCLUDE_DIR = include
+OBJS_DIR = objs
 
-
-# O arquivo executável final
-TARGET = $(NAME)
-
-# Busca arquivos .cpp e mapeia para .o
+# Arquivos
 SRCS := $(shell find $(SRCS_DIR) -type f -name "*.cpp")
 OBJS := $(patsubst $(SRCS_DIR)/%.cpp, $(OBJS_DIR)/%.o, $(SRCS))
+HEADERS := $(wildcard $(INCLUDE_DIR)/*.hpp $(INCLUDE_DIR)/*.h)
 
 # Regra principal
-all: $(TARGET)
+all: $(NAME)
 
-# Como montar o executável final
-$(TARGET): $(OBJS)
-	
-	@$(CXX) $(CXXFLAGS) $(CPPFLAGS) $(OBJS) -o $@
-	@printf "$(GREEN)🚀 Release binary created at $@$(RESET)\n"
+# Linkagem do executável
+$(NAME): $(OBJS)
+	@$(CXX) $(CXXFLAGS) $(OBJS) -o $@
+	@printf "$(GREEN)Executable created: $@$(RESET)\n"
 
-# Como compilar cada .cpp em um .o
-$(OBJS_DIR)/%.o: $(SRCS_DIR)/%.cpp
+# Compilação dos arquivos objeto
+$(OBJS_DIR)/%.o: $(SRCS_DIR)/%.cpp $(HEADERS)
 	@mkdir -p $(@D)
-	@$(CXX) $(CXXFLAGS) -c $< -o $@
+	@$(CXX) $(CXXFLAGS) $(CPPFLAGS) -c $< -o $@
 
-# Limpeza dos objetos
+# Remove arquivos objeto
 clean:
 	@rm -rf $(OBJS_DIR)
-	@printf "$(RED)🧹 Object folders removed.$(RESET)\n"
+	@printf "$(RED)Object files removed.$(RESET)\n"
 
-# Limpeza total
+# Remove arquivos objeto e executável
 fclean: clean
-	@rm -rf $(NAME)
-	@printf "$(RED)💥 Binaries removed.$(RESET)\n"
+	@rm -f $(NAME)
+	@printf "$(RED)Executable removed.$(RESET)\n"
 
-# Refazer tudo
+# Recompila tudo
 re: fclean all
 
 .PHONY: all clean fclean re
