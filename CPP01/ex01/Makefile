@@ -3,14 +3,14 @@
 #                                                         :::      ::::::::    #
 #    Makefile                                           :+:      :+:    :+:    #
 #                                                     +:+ +:+         +:+      #
-#    By: bchagas- <bchagas-@student.42.fr>          +#+  +:+       +#+         #
+#    By: chagas <chagas@student.42.fr>              +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/08/18 02:51:04 by chagas            #+#    #+#              #
-#    Updated: 2026/09/30 03:14:14 by bchagas-         ###   ########.fr        #
+#    Updated: 2026/12/06 01:57:21 by chagas           ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
-NAME = zombie
+NAME = zombieHorder
 
 # Convenções de C++
 CXX = c++
