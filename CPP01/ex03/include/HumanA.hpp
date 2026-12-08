@@ -6,7 +6,7 @@
 /*   By: chagas <chagas@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/06 22:27:37 by chagas            #+#    #+#             */
-/*   Updated: 2026/12/06 22:58:31 by chagas           ###   ########.fr       */
+/*   Updated: 2026/12/07 18:08:35 by chagas           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,13 +18,13 @@
 
 class HumanA
 {
-private:
-    std::string name;
-    Weapon& weapon;
+    private:
+        std::string name;
+        Weapon& weapon;
 
-public:
-    HumanA(std::string name, Weapon& weapon);
-    void attack() const;
+    public:
+        HumanA(std::string name, Weapon& weapon);
+        void attack() const;
 };
 
 #endif

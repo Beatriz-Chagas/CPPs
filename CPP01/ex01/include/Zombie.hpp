@@ -6,7 +6,7 @@
 /*   By: chagas <chagas@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/04 04:03:51 by chagas            #+#    #+#             */
-/*   Updated: 2026/12/05 17:30:09 by chagas           ###   ########.fr       */
+/*   Updated: 2026/12/07 18:08:52 by chagas           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,14 +18,14 @@
 
 class Zombie
 {
-private:
-    std::string name;
+    private:
+        std::string name;
 
-public:
-    Zombie();
-    ~Zombie();
-    void announce(void);
-    void setName(std::string name);
+    public:
+        Zombie();
+        ~Zombie();
+        void announce(void);
+        void setName(std::string name);
 
 };
 

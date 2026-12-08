@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   Zombie.hpp                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: bchagas- <bchagas-@student.42.fr>          +#+  +:+       +#+        */
+/*   By: chagas <chagas@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/09/13 03:16:14 by bchagas-          #+#    #+#             */
-/*   Updated: 2026/09/13 03:57:18 by bchagas-         ###   ########.fr       */
+/*   Updated: 2026/12/07 18:08:58 by chagas           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,13 +18,13 @@
 
 class Zombie
 {
-private:
-    std::string name;
+    private:
+        std::string name;
 
-public:
-    Zombie(std::string z_name);
-    ~Zombie();
-    void announce(void);
+    public:
+        Zombie(std::string z_name);
+        ~Zombie();
+        void announce(void);
 };
 
 Zombie* newZombie( std::string name );

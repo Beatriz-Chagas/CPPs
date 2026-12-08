@@ -6,7 +6,7 @@
 /*   By: chagas <chagas@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 02:02:22 by chagas            #+#    #+#             */
-/*   Updated: 2026/12/07 02:02:23 by chagas           ###   ########.fr       */
+/*   Updated: 2026/12/07 18:08:31 by chagas           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,14 +19,14 @@
 
 class HumanB
 {
-private:
-    std::string name;
-    Weapon* weapon;
+    private:
+        std::string name;
+        Weapon* weapon;
 
-public:
-    HumanB(std::string name);
-    void setWeapon(Weapon& weapon);
-    void attack() const;
+    public:
+        HumanB(std::string name);
+        void setWeapon(Weapon& weapon);
+        void attack() const;
 };
 
 #endif
