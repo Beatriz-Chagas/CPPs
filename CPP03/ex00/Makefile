@@ -3,65 +3,40 @@
 #                                                         :::      ::::::::    #
 #    Makefile                                           :+:      :+:    :+:    #
 #                                                     +:+ +:+         +:+      #
-#    By: chagas <chagas@student.42.fr>              +#+  +:+       +#+         #
+#    By: bchagas- <bchagas-@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
-#    Created: 2026/12/07 03:47:42 by chagas            #+#    #+#              #
-#    Updated: 2026/12/15 18:09:42 by chagas           ###   ########.fr        #
+#    Created: 2026/12/16 02:13:07 by bchagas-          #+#    #+#              #
+#    Updated: 2026/12/16 02:13:28 by bchagas-         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
 
 NAME = claptrap
 
-# Convenções de C++
-CXX = c++
-CXXFLAGS = -Wall -Wextra -Werror -std=c++98
-CPPFLAGS = -I./include
+CC = c++
+CFLAGS = -Wall -Wextra -Werror -std=c++98
 
-# Cores
-GREEN  = \033[0;32m
-RED    = \033[0;31m
-BLUE   = \033[0;34m
-YELLOW = \033[0;33m
-RESET  = \033[0m
+INCLUDES = -Iinclude
 
-# Diretórios
-OBJS_DIR = objs
-SRCS_DIR = src
+SRC = src/main.cpp \
+      src/ClapTrap.cpp
 
+OBJ = $(SRC:.cpp=.o)
 
-# O arquivo executável final
-TARGET = $(NAME)
+all: $(NAME)
 
-# Busca arquivos .cpp e mapeia para .o
-SRCS := $(shell find $(SRCS_DIR) -type f -name "*.cpp")
-OBJS := $(patsubst $(SRCS_DIR)/%.cpp, $(OBJS_DIR)/%.o, $(SRCS))
+$(NAME): $(OBJ)
+	$(CC) $(CFLAGS) $(OBJ) -o $(NAME)
 
-# Regra principal
-all: $(TARGET)
+%.o: %.cpp
+	$(CC) $(CFLAGS) $(INCLUDES) -c $< -o $@
 
-# Como montar o executável final
-$(TARGET): $(OBJS)
-	
-	@$(CXX) $(CXXFLAGS) $(CPPFLAGS) $(OBJS) -o $@
-	@printf "$(GREEN)🚀 Release binary created at $@$(RESET)\n"
-
-# Como compilar cada .cpp em um .o
-$(OBJS_DIR)/%.o: $(SRCS_DIR)/%.cpp
-	@mkdir -p $(@D)
-	@$(CXX) $(CXXFLAGS) -c $< -o $@
-
-# Limpeza dos objetos
 clean:
-	@rm -rf $(OBJS_DIR)
-	@printf "$(RED)🧹 Object folders removed.$(RESET)\n"
+	rm -f $(OBJ)
 
-# Limpeza total
 fclean: clean
-	@rm -rf $(NAME)
-	@printf "$(RED)💥 Binaries removed.$(RESET)\n"
+	rm -f $(NAME)
 
-# Refazer tudo
 re: fclean all
 
 .PHONY: all clean fclean re

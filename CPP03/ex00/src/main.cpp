@@ -6,11 +6,11 @@
 /*   By: bchagas- <bchagas-@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/15 18:08:55 by chagas            #+#    #+#             */
-/*   Updated: 2026/12/16 00:55:03 by bchagas-         ###   ########.fr       */
+/*   Updated: 2026/12/16 02:13:36 by bchagas-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "../include/ClapTrap.hpp"
+#include "ClapTrap.hpp"
 
 int main()
 {

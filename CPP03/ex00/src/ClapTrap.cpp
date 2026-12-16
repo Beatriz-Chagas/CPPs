@@ -6,12 +6,12 @@
 /*   By: bchagas- <bchagas-@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/15 18:07:46 by chagas            #+#    #+#             */
-/*   Updated: 2026/12/16 00:52:56 by bchagas-         ###   ########.fr       */
+/*   Updated: 2026/12/16 02:13:44 by bchagas-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 
-#include "../include/ClapTrap.hpp"
+#include "ClapTrap.hpp"
 
 ClapTrap::ClapTrap(const std::string& name)
     : _name(name), _hitPoints(10), _energyPoints(10), _attackDamage(0)
