@@ -6,10 +6,9 @@
 /*   By: bchagas- <bchagas-@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 03:54:15 by bchagas-          #+#    #+#             */
-/*   Updated: 2026/12/16 03:56:56 by bchagas-         ###   ########.fr       */
+/*   Updated: 2026/12/16 03:58:01 by bchagas-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
 
 #include "../include/ClapTrap.hpp"
 #include "../include/FragTrap.hpp"
