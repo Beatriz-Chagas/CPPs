@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ClapTrap.hpp                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: chagas <chagas@student.42.fr>              +#+  +:+       +#+        */
+/*   By: bchagas- <bchagas-@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/15 18:06:10 by chagas            #+#    #+#             */
-/*   Updated: 2026/12/15 18:06:11 by chagas           ###   ########.fr       */
+/*   Updated: 2026/12/16 00:53:22 by bchagas-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,6 +34,8 @@ public:
     void attack(const std::string& target);
     void takeDamage(unsigned int amount);
     void beRepaired(unsigned int amount);
+    unsigned int getHitPoints() const;
+    unsigned int getEnergyPoints() const;
 };
 
 #endif
