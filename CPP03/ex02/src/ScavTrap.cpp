@@ -6,7 +6,7 @@
 /*   By: bchagas- <bchagas-@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/15 22:28:15 by bchagas-          #+#    #+#             */
-/*   Updated: 2026/12/16 02:35:36 by bchagas-         ###   ########.fr       */
+/*   Updated: 2026/12/16 04:50:48 by bchagas-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,7 +32,7 @@ ScavTrap& ScavTrap::operator=(const ScavTrap& other)
         ClapTrap::operator=(other);
     std::cout << "ScavTrap " << _name << " has been assigned!" << std::endl;
     
-    return (*this);return (*this);
+    return (*this);
 }
 
 ScavTrap::~ScavTrap()
