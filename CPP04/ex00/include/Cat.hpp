@@ -6,7 +6,7 @@
 /*   By: bchagas- <bchagas-@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 05:37:29 by bchagas-          #+#    #+#             */
-/*   Updated: 2026/12/16 05:37:30 by bchagas-         ###   ########.fr       */
+/*   Updated: 2026/12/16 06:13:40 by bchagas-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,13 +18,13 @@
 
 class Cat : public Animal
 {
-public:
-    Cat();
-    Cat(const Cat& other);
-    Cat& operator=(const Cat& other);
-    ~Cat();
+    public:
+        Cat();
+        Cat(const Cat& other);
+        Cat& operator=(const Cat& other);
+        ~Cat();
 
-    void makeSound() const;
+        void makeSound() const;
 };
 
 #endif

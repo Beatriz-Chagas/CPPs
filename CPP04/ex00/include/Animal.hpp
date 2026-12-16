@@ -6,7 +6,7 @@
 /*   By: bchagas- <bchagas-@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 05:35:56 by bchagas-          #+#    #+#             */
-/*   Updated: 2026/12/16 05:36:19 by bchagas-         ###   ########.fr       */
+/*   Updated: 2026/12/16 06:13:36 by bchagas-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,17 +18,17 @@
 
 class Animal
 {
-protected:
-    std::string type;
+    protected:
+        std::string type;
 
-public:
-    Animal();
-    Animal(const Animal& other);
-    Animal& operator=(const Animal& other);
-    virtual ~Animal();
+    public:
+        Animal();
+        Animal(const Animal& other);
+        Animal& operator=(const Animal& other);
+        virtual ~Animal();
 
-    std::string getType() const;
-    virtual void makeSound() const;
+        std::string getType() const;
+        virtual void makeSound() const;
 };
 
 #endif

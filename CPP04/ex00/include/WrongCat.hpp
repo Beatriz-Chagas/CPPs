@@ -6,7 +6,7 @@
 /*   By: bchagas- <bchagas-@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 05:38:45 by bchagas-          #+#    #+#             */
-/*   Updated: 2026/12/16 05:38:46 by bchagas-         ###   ########.fr       */
+/*   Updated: 2026/12/16 06:13:51 by bchagas-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,13 +18,13 @@
 
 class WrongCat : public WrongAnimal
 {
-public:
-    WrongCat();
-    WrongCat(const WrongCat& other);
-    WrongCat& operator=(const WrongCat& other);
-    ~WrongCat();
+    public:
+        WrongCat();
+        WrongCat(const WrongCat& other);
+        WrongCat& operator=(const WrongCat& other);
+        ~WrongCat();
 
-    void makeSound() const;
+        void makeSound() const;
 };
 
 #endif

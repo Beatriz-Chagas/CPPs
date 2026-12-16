@@ -6,7 +6,7 @@
 /*   By: bchagas- <bchagas-@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 05:37:46 by bchagas-          #+#    #+#             */
-/*   Updated: 2026/12/16 05:37:47 by bchagas-         ###   ########.fr       */
+/*   Updated: 2026/12/16 06:13:47 by bchagas-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,17 +19,17 @@
 
 class WrongAnimal
 {
-protected:
-    std::string type;
+    protected:
+        std::string type;
 
-public:
-    WrongAnimal();
-    WrongAnimal(const WrongAnimal& other);
-    WrongAnimal& operator=(const WrongAnimal& other);
-    ~WrongAnimal();
+    public:
+        WrongAnimal();
+        WrongAnimal(const WrongAnimal& other);
+        WrongAnimal& operator=(const WrongAnimal& other);
+        ~WrongAnimal();
 
-    std::string getType() const;
-    void makeSound() const;
+        std::string getType() const;
+        void makeSound() const;
 };
 
 #endif

@@ -6,7 +6,7 @@
 /*   By: bchagas- <bchagas-@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 05:36:59 by bchagas-          #+#    #+#             */
-/*   Updated: 2026/12/16 05:37:03 by bchagas-         ###   ########.fr       */
+/*   Updated: 2026/12/16 06:13:43 by bchagas-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,13 +17,13 @@
 
 class Dog : public Animal
 {
-public:
-    Dog();
-    Dog(const Dog& other);
-    Dog& operator=(const Dog& other);
-    ~Dog();
+    public:
+        Dog();
+        Dog(const Dog& other);
+        Dog& operator=(const Dog& other);
+        ~Dog();
 
-    void makeSound() const;
+        void makeSound() const;
 };
 
 #endif
