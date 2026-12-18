@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   Cat.cpp                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: bchagas- <bchagas-@student.42.fr>          +#+  +:+       +#+        */
+/*   By: chagas <chagas@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 05:37:36 by bchagas-          #+#    #+#             */
-/*   Updated: 2026/12/16 16:44:10 by bchagas-         ###   ########.fr       */
+/*   Updated: 2026/12/18 02:40:04 by chagas           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,7 +28,10 @@ Cat& Cat::operator=(const Cat& other)
     std::cout << "Cat assignment operator called" << std::endl;
 
     if (this != &other)
+    {
         this->type = other.type;
+        *this->brain = *other.brain;
+    }
 
     return *this;
 }
@@ -36,6 +39,7 @@ Cat& Cat::operator=(const Cat& other)
 Cat::~Cat()
 {
     std::cout << "Cat destructor called" << std::endl;
+    delete this->brain;
 }
 
 void Cat::makeSound() const
@@ -48,7 +52,7 @@ void Cat::setBrain(const Brain &brain)
     *this->brain = brain;
 }
 
-Brain &Cat::getBrain(void)
+Brain *Cat::getBrain(void)
 {
-    return (*brain);
+    return (this->brain);
 }

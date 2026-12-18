@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   Dog.hpp                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: bchagas- <bchagas-@student.42.fr>          +#+  +:+       +#+        */
+/*   By: chagas <chagas@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 05:36:59 by bchagas-          #+#    #+#             */
-/*   Updated: 2026/12/16 19:36:07 by bchagas-         ###   ########.fr       */
+/*   Updated: 2026/12/18 02:40:04 by chagas           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,8 +29,8 @@ class Dog : public Animal
 
         void makeSound() const;
 
-        void Dog::setBrain(const Brain &brain);
-        Brain &Dog::getBrain(void);
+        void setBrain(const Brain &brain);
+        Brain *getBrain(void);
 };
 
 #endif

@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   Cat.hpp                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: bchagas- <bchagas-@student.42.fr>          +#+  +:+       +#+        */
+/*   By: chagas <chagas@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 05:37:29 by bchagas-          #+#    #+#             */
-/*   Updated: 2026/12/16 16:44:29 by bchagas-         ###   ########.fr       */
+/*   Updated: 2026/12/18 02:40:04 by chagas           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,8 +30,8 @@ class Cat : public Animal
 
         void makeSound() const;
 
-        void Cat::setBrain(const Brain &brain);
-        Brain &Cat::getBrain(void);
+        void setBrain(const Brain &brain);
+        Brain *getBrain(void);
 };
 
 #endif

@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   Dog.cpp                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: bchagas- <bchagas-@student.42.fr>          +#+  +:+       +#+        */
+/*   By: chagas <chagas@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 05:37:13 by bchagas-          #+#    #+#             */
-/*   Updated: 2026/12/16 19:35:29 by bchagas-         ###   ########.fr       */
+/*   Updated: 2026/12/18 02:40:04 by chagas           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -53,7 +53,7 @@ void Dog::setBrain(const Brain &brain)
     *this->brain = brain;
 }
 
-Brain &Dog::getBrain(void)
+Brain *Dog::getBrain(void)
 {
-    return (*brain);
+    return (this->brain);
 }
